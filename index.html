@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Student Grading Evaluation</title>
+</head>
+<body class="bg-gray-50 min-h-screen">
+   <div class="max-w-3xl mx-auto p-8">
+        <h1 class="font-bold text-4xl text-gray-700 text-center">STUDENTS GRADING EVALUATION</h1>
+        <p class="font-bold text-lg text-blue-500 text-center mt-2">Please fill out the evaluation form for student grading</p>
+
+        <form id="scoreForm" class="mt-8 space-y-6">
+            <div>
+                <p class="font-bold text-lg mb-2">Student full name</p>
+                <div class="flex gap-4">
+                    <input type="text" id="firstName" class="flex-1 h-10 border-2 border-gray-400 rounded px-4 bg-white" placeholder="Enter first name">
+                    <input type="text" id="lastName" class="flex-1 h-10 border-2 border-gray-400 rounded px-4 bg-white" placeholder="Enter last name">
+                </div>
+            </div>
+
+            <div id="subjectsContainer" class="space-y-4">
+                <div class="flex gap-4">
+                    <input type="text" name="subject" class="flex-1 h-10 border-2 border-gray-400 rounded px-4 bg-white" placeholder="Subject name" value="Maths">
+                    <input type="text" name="score" class="flex-1 h-10 border-2 border-gray-400 rounded px-4 bg-white" placeholder="Score 0-100">
+                </div>
+                <div class="flex gap-4">
+                    <input type="text" name="subject" class="flex-1 h-10 border-2 border-gray-400 rounded px-4 bg-white" placeholder="Subject name" value="English">
+                    <input type="text" name="score" class="flex-1 h-10 border-2 border-gray-400 rounded px-4 bg-white" placeholder="Score 0-100">
+                </div>
+                <div class="flex gap-4">
+                    <input type="text" name="subject" class="flex-1 h-10 border-2 border-gray-400 rounded px-4 bg-white" placeholder="Subject name" value="Chemistry">
+                    <input type="text" name="score" class="flex-1 h-10 border-2 border-gray-400 rounded px-4 bg-white" placeholder="Score 0-100">
+                </div>
+                <div class="flex gap-4">
+                    <input type="text" name="subject" class="flex-1 h-10 border-2 border-gray-400 rounded px-4 bg-white" placeholder="Subject name" value="Physics">
+                    <input type="text" name="score" class="flex-1 h-10 border-2 border-gray-400 rounded px-4 bg-white" placeholder="Score 0-100">
+                </div>
+            </div>
+
+            <div class="flex gap-4">
+                <button type="button" id="addSubjectBtn" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600 disabled:bg-gray-400">
+                    Add Subject
+                </button>
+                <button type="submit" class="bg-green-500 text-white px-6 py-2 rounded hover:bg-green-600 font-bold">
+                    Submit
+                </button>
+            </div>
+
+            <div id="result" class="text-lg font-bold mt-4"></div>
+        </form>
+   </div>
+
+<script src="assign.js"></script>
+</body>
+</html>
